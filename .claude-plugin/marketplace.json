@@ -89,6 +89,13 @@
       "source": "./plugins/goaljaby",
       "category": "productivity",
       "tags": ["goal", "goaljaby", "PRD", "validation", "recovery", "compact", "claude-code", "korean"]
+    },
+    {
+      "name": "good-boss-prompting",
+      "description": "Structured abduction workflow for \"why\" questions with an unknown cause — 20 anomalies, then 15 hypotheses, with a hard stop for human selection at every stage instead of collapsing onto one explanation.",
+      "source": "./plugins/good-boss-prompting",
+      "category": "productivity",
+      "tags": ["abduction", "root-cause", "hypothesis", "anomaly", "why", "human-in-the-loop", "good-boss-prompting", "korean"]
     }
   ]
 }

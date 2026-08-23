@@ -1,0 +1,23 @@
+{
+  "name": "good-boss-prompting",
+  "version": "0.1.0",
+  "description": "Structured abduction workflow for \"why\" questions where the cause or frame is unknown — the AI mass-produces 20 anomalies then 15 hypotheses and hard-stops for human selection at every stage, instead of collapsing onto the single most probable explanation.",
+  "author": {
+    "name": "momobo-o",
+    "url": "https://github.com/momobo-o"
+  },
+  "homepage": "https://github.com/momobo-o/good-boss-prompting",
+  "repository": "https://github.com/momobo-o/good-boss-prompting",
+  "license": "MIT",
+  "keywords": [
+    "abduction",
+    "root-cause",
+    "hypothesis",
+    "anomaly",
+    "why",
+    "human-in-the-loop",
+    "good-boss-prompting",
+    "굿보스프롬프팅",
+    "korean"
+  ]
+}

@@ -70,6 +70,7 @@ After install or update, restart Claude Code to activate the plugin.
 | [insane-search](https://github.com/fivetaku/insane-search) | Auto-bypass for blocked websites — Phase 0→3 adaptive scheduler, no API keys |
 | [insane-design](https://github.com/fivetaku/insane-design) | Analyze any website's CSS into a design system — design tokens from URL |
 | [goaljaby](https://github.com/fivetaku/goaljaby) | PRD-to-/goal bridge for Claude Code — 5 Korean review docs + chat review summary, goal starts on the next turn after your approval |
+| [good-boss-prompting](https://github.com/momobo-o/good-boss-prompting) | Abduction workflow for "why" questions with no known cause — 20 anomalies, 15 hypotheses, and a hard stop so you pick, not the AI |
 
 > More plugins are added regularly. Watch the repo to get notified of new releases.
 
